@@ -1,0 +1,8 @@
+# Dependencies for the full SAHAARA Streamlit deployment.
+# The chatbot retains its original Qwen weights and generation options.
+streamlit>=1.40,<2
+torch>=2.4
+transformers>=4.45,<5
+accelerate>=0.34
+pandas>=1.5
+numpy>=1.24
